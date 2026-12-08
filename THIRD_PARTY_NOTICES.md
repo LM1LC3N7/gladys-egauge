@@ -54,3 +54,5 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 The certificates of `test/fixtures/certs` and the real-clock helpers of
 `test/helpers/realclock.js` come from the shared test kit of these
 integrations (Apache-2.0, same author): tests only, not in the image.
+
+eGauge and its logo are trademarks of eGauge Systems LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by eGauge Systems LLC.

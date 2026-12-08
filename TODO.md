@@ -94,3 +94,4 @@
 ## Next patch
 
 - Review minors: see `_lots/lot25/reviews/egauge-r3.md` (m1 textes de l ancienne règle et statut noIdentity, m2 n° de série redemandé à chaque lecture sur 200+error).
+- 2026-12-08 — Logo: permitted; policies at https://www.egauge.net/policy/ (shipping, warranty, privacy, data plan, license) have no clause on logos or marks; logo = https://www.egauge.net/django_static/images/logo_eGauge_bug_54x54.png (site header logo, 54x54 only size offered); holder eGauge Systems LLC read in the footer and the warranty page.

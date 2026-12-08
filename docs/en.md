@@ -161,3 +161,5 @@ are never mixed with the first one's.
 
 Gladys takes at most 250 values a minute from the integration: with many
 registers, the devices take turns.
+
+eGauge and its logo are trademarks of eGauge Systems LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by eGauge Systems LLC.

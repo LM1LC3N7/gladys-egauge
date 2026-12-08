@@ -35,3 +35,5 @@ and what is left to check on a real meter.
 ## License
 
 Apache-2.0 (`LICENSE`), with the notices of `THIRD_PARTY_NOTICES.md`.
+
+eGauge and its logo are trademarks of eGauge Systems LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by eGauge Systems LLC.

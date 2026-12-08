@@ -168,3 +168,5 @@ retenues**), pour ne jamais mêler ses compteurs à ceux du premier.
 
 Gladys reçoit au plus 250 valeurs par minute de l'intégration : avec beaucoup
 de registres, les appareils passent à tour de rôle.
+
+eGauge et son logo sont des marques d'eGauge Systems LLC. Cette intégration est non officielle, sans lien avec eGauge Systems LLC ni approuvée par eGauge Systems LLC.
