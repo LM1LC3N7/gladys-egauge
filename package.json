@@ -1,6 +1,6 @@
 {
   "name": "gladys-egauge",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "eGauge energy meters for Gladys Assistant, through the official local WebAPI: power and energy of every register (circuits, solar, grid), read-only.",
   "type": "module",
